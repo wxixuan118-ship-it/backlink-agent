@@ -2333,456 +2333,6 @@
       "notes": ""
     },
     {
-      "name": "Freemiumai",
-      "url": "https://freemiumai.net",
-      "status": "failed",
-      "http_status": 404,
-      "attempt": 1,
-      "timestamp": "2026-12-07T22:16:57.962258+00:00",
-      "notes": ""
-    },
-    {
-      "name": "Aisourcehub",
-      "url": "https://aisourcehub.com/ai-tools",
-      "status": "failed",
-      "http_status": null,
-      "attempt": 3,
-      "timestamp": "2026-12-07T22:17:06.577270+00:00",
-      "notes": "Exceeded retries"
-    },
-    {
-      "name": "Aitoolsnetwork",
-      "url": "https://aitoolsnetwork.com",
-      "status": "failed",
-      "http_status": null,
-      "attempt": 3,
-      "timestamp": "2026-12-07T22:17:14.938810+00:00",
-      "notes": "Exceeded retries"
-    },
-    {
-      "name": "Nextgentools",
-      "url": "https://nextgentools.me",
-      "status": "failed",
-      "http_status": 404,
-      "attempt": 1,
-      "timestamp": "2026-12-07T22:17:22.224035+00:00",
-      "notes": ""
-    },
-    {
-      "name": "Theaigeneration",
-      "url": "https://theaigeneration.com",
-      "status": "failed",
-      "http_status": 500,
-      "attempt": 1,
-      "timestamp": "2026-12-07T22:17:40.438272+00:00",
-      "notes": ""
-    },
-    {
-      "name": "Bigailist",
-      "url": "https://bigailist.com",
-      "status": "failed",
-      "http_status": 405,
-      "attempt": 1,
-      "timestamp": "2026-12-07T22:17:44.161824+00:00",
-      "notes": ""
-    },
-    {
-      "name": "Gptforthat",
-      "url": "https://gptforthat.com/discover",
-      "status": "failed",
-      "http_status": 404,
-      "attempt": 1,
-      "timestamp": "2026-12-07T22:17:49.539968+00:00",
-      "notes": ""
-    },
-    {
-      "name": "Aiagentsbase",
-      "url": "https://aiagentsbase.com",
-      "status": "failed",
-      "http_status": 405,
-      "attempt": 1,
-      "timestamp": "2026-12-07T22:17:53.386280+00:00",
-      "notes": ""
-    },
-    {
-      "name": "Aitoolscover",
-      "url": "https://aitoolscover.com",
-      "status": "failed",
-      "http_status": 405,
-      "attempt": 1,
-      "timestamp": "2026-12-07T22:17:57.891819+00:00",
-      "notes": ""
-    },
-    {
-      "name": "Woy",
-      "url": "https://woy.ai",
-      "status": "failed",
-      "http_status": 405,
-      "attempt": 1,
-      "timestamp": "2026-12-07T22:18:02.549365+00:00",
-      "notes": ""
-    },
-    {
-      "name": "Aidirs",
-      "url": "https://aidirs.org",
-      "status": "failed",
-      "http_status": 403,
-      "attempt": 1,
-      "timestamp": "2026-12-07T22:18:06.067826+00:00",
-      "notes": ""
-    },
-    {
-      "name": "Wtcraft",
-      "url": "https://wtcraft.com/",
-      "status": "failed",
-      "http_status": null,
-      "attempt": 3,
-      "timestamp": "2026-12-07T22:18:13.459696+00:00",
-      "notes": "Exceeded retries"
-    },
-    {
-      "name": "Theralist",
-      "url": "https://theralist.ca/",
-      "status": "failed",
-      "http_status": 403,
-      "attempt": 1,
-      "timestamp": "2026-12-07T22:18:17.048718+00:00",
-      "notes": ""
-    },
-    {
-      "name": "Topindie",
-      "url": "https://topindie.dev/",
-      "status": "failed",
-      "http_status": null,
-      "attempt": 3,
-      "timestamp": "2026-12-07T22:19:24.541888+00:00",
-      "notes": "Exceeded retries"
-    },
-    {
-      "name": "Dr",
-      "url": "https://dr.cchostvps.xyz/",
-      "status": "failed",
-      "http_status": null,
-      "attempt": 3,
-      "timestamp": "2026-12-07T22:19:32.134182+00:00",
-      "notes": "Exceeded retries"
-    },
-    {
-      "name": "Gocafehunt",
-      "url": "https://www.gocafehunt.com/",
-      "status": "failed",
-      "http_status": 403,
-      "attempt": 1,
-      "timestamp": "2026-12-07T22:19:36.608561+00:00",
-      "notes": ""
-    },
-    {
-      "name": "Testdev",
-      "url": "https://testdev.tools/",
-      "status": "failed",
-      "http_status": 404,
-      "attempt": 1,
-      "timestamp": "2026-12-07T22:19:40.628912+00:00",
-      "notes": ""
-    },
-    {
-      "name": "Linkvertex",
-      "url": "https://www.linkvertex.com/",
-      "status": "failed",
-      "http_status": 404,
-      "attempt": 1,
-      "timestamp": "2026-12-07T22:19:47.774806+00:00",
-      "notes": ""
-    },
-    {
-      "name": "Agentarius",
-      "url": "https://agentarius.ai/",
-      "status": "failed",
-      "http_status": 405,
-      "attempt": 1,
-      "timestamp": "2026-12-07T22:19:51.703787+00:00",
-      "notes": ""
-    },
-    {
-      "name": "Ugcpicks",
-      "url": "https://ugcpicks.com/",
-      "status": "failed",
-      "http_status": 405,
-      "attempt": 1,
-      "timestamp": "2026-12-07T22:19:55.242677+00:00",
-      "notes": ""
-    },
-    {
-      "name": "A2zdir",
-      "url": "https://www.a2zdir.com/",
-      "status": "failed",
-      "http_status": 404,
-      "attempt": 1,
-      "timestamp": "2026-12-07T22:20:00.052232+00:00",
-      "notes": ""
-    },
-    {
-      "name": "Dir",
-      "url": "https://www.dir.cx/",
-      "status": "failed",
-      "http_status": 404,
-      "attempt": 1,
-      "timestamp": "2026-12-07T22:20:06.738399+00:00",
-      "notes": ""
-    },
-    {
-      "name": "Brightlinksdirectory",
-      "url": "https://www.brightlinksdirectory.com/",
-      "status": "failed",
-      "http_status": 404,
-      "attempt": 1,
-      "timestamp": "2026-12-07T22:20:12.774550+00:00",
-      "notes": ""
-    },
-    {
-      "name": "Elitedir",
-      "url": "https://www.elitedir.com/",
-      "status": "failed",
-      "http_status": 404,
-      "attempt": 1,
-      "timestamp": "2026-12-07T22:20:18.237641+00:00",
-      "notes": ""
-    },
-    {
-      "name": "Katie",
-      "url": "https://katie.chat/",
-      "status": "failed",
-      "http_status": 405,
-      "attempt": 1,
-      "timestamp": "2026-12-07T22:20:22.879106+00:00",
-      "notes": ""
-    },
-    {
-      "name": "Mediaai",
-      "url": "https://www.mediaai.art/",
-      "status": "failed",
-      "http_status": 403,
-      "attempt": 1,
-      "timestamp": "2026-12-07T22:20:27.643634+00:00",
-      "notes": ""
-    },
-    {
-      "name": "Clawcloud",
-      "url": "https://clawcloud.im/",
-      "status": "failed",
-      "http_status": 404,
-      "attempt": 1,
-      "timestamp": "2026-12-07T22:20:31.792635+00:00",
-      "notes": ""
-    },
-    {
-      "name": "Ufind",
-      "url": "https://ufind.best/",
-      "status": "failed",
-      "http_status": 405,
-      "attempt": 1,
-      "timestamp": "2026-12-07T22:20:36.576218+00:00",
-      "notes": ""
-    },
-    {
-      "name": "Nuxtbase",
-      "url": "https://nuxtbase.com/",
-      "status": "failed",
-      "http_status": 405,
-      "attempt": 1,
-      "timestamp": "2026-12-07T22:20:40.553291+00:00",
-      "notes": ""
-    },
-    {
-      "name": "Shadcntemplates",
-      "url": "https://shadcntemplates.com/",
-      "status": "failed",
-      "http_status": 405,
-      "attempt": 1,
-      "timestamp": "2026-12-07T22:20:44.105012+00:00",
-      "notes": ""
-    },
-    {
-      "name": "Swhouses",
-      "url": "https://swhouses.com.br/",
-      "status": "failed",
-      "http_status": null,
-      "attempt": 3,
-      "timestamp": "2026-12-07T22:20:51.942843+00:00",
-      "notes": "Exceeded retries"
-    },
-    {
-      "name": "Coupon",
-      "url": "https://coupon.mkdirs.com/",
-      "status": "failed",
-      "http_status": null,
-      "attempt": 3,
-      "timestamp": "2026-12-07T22:20:59.737949+00:00",
-      "notes": "Exceeded retries"
-    },
-    {
-      "name": "Bestfreetools",
-      "url": "https://www.bestfreetools.io/",
-      "status": "failed",
-      "http_status": 405,
-      "attempt": 1,
-      "timestamp": "2026-12-07T22:21:03.716963+00:00",
-      "notes": ""
-    },
-    {
-      "name": "Prosaashub",
-      "url": "https://prosaashub.com/",
-      "status": "failed",
-      "http_status": null,
-      "attempt": 3,
-      "timestamp": "2026-12-07T22:21:11.500520+00:00",
-      "notes": "Exceeded retries"
-    },
-    {
-      "name": "Novavoice",
-      "url": "https://novavoice.app/",
-      "status": "failed",
-      "http_status": 404,
-      "attempt": 1,
-      "timestamp": "2026-12-07T22:21:14.923101+00:00",
-      "notes": ""
-    },
-    {
-      "name": "Tryhoudini",
-      "url": "https://www.tryhoudini.app/",
-      "status": "failed",
-      "http_status": null,
-      "attempt": 3,
-      "timestamp": "2026-12-07T22:21:22.396832+00:00",
-      "notes": "Exceeded retries"
-    },
-    {
-      "name": "Praneetbrar",
-      "url": "https://praneetbrar.com/backlink-marketplace",
-      "status": "failed",
-      "http_status": 405,
-      "attempt": 1,
-      "timestamp": "2026-12-07T22:21:26.943443+00:00",
-      "notes": ""
-    },
-    {
-      "name": "Onefreepage",
-      "url": "https://onefreepage.com/",
-      "status": "failed",
-      "http_status": 403,
-      "attempt": 1,
-      "timestamp": "2026-12-07T22:21:30.414923+00:00",
-      "notes": ""
-    },
-    {
-      "name": "Giftscraftschina",
-      "url": "https://giftscraftschina.com/",
-      "status": "failed",
-      "http_status": 404,
-      "attempt": 1,
-      "timestamp": "2026-12-07T22:21:35.272576+00:00",
-      "notes": ""
-    },
-    {
-      "name": "Scooparticles",
-      "url": "https://www.scooparticles.com/",
-      "status": "failed",
-      "http_status": 404,
-      "attempt": 1,
-      "timestamp": "2026-12-07T22:21:40.486099+00:00",
-      "notes": ""
-    },
-    {
-      "name": "Webuylandfast",
-      "url": "https://webuylandfast.com/",
-      "status": "failed",
-      "http_status": 404,
-      "attempt": 1,
-      "timestamp": "2026-12-07T22:21:45.160127+00:00",
-      "notes": ""
-    },
-    {
-      "name": "Perso",
-      "url": "https://perso.ai/",
-      "status": "failed",
-      "http_status": 405,
-      "attempt": 1,
-      "timestamp": "2026-12-07T22:21:50.131097+00:00",
-      "notes": ""
-    },
-    {
-      "name": "Backlinks List",
-      "url": "https://backlinks-list.com/",
-      "status": "failed",
-      "http_status": null,
-      "attempt": 3,
-      "timestamp": "2026-12-07T22:22:59.795471+00:00",
-      "notes": "Exceeded retries"
-    },
-    {
-      "name": "Saasboilerplate",
-      "url": "https://saasboilerplate.fr/",
-      "status": "failed",
-      "http_status": 403,
-      "attempt": 1,
-      "timestamp": "2026-12-07T22:23:04.656996+00:00",
-      "notes": ""
-    },
-    {
-      "name": "Opensourceboilerplates",
-      "url": "https://opensourceboilerplates.com/",
-      "status": "failed",
-      "http_status": 405,
-      "attempt": 1,
-      "timestamp": "2026-12-07T22:23:08.390653+00:00",
-      "notes": ""
-    },
-    {
-      "name": "Saascore",
-      "url": "https://saascore.com/",
-      "status": "failed",
-      "http_status": 405,
-      "attempt": 1,
-      "timestamp": "2026-12-07T22:23:13.127882+00:00",
-      "notes": ""
-    },
-    {
-      "name": "Topboilerplate",
-      "url": "https://topboilerplate.com/",
-      "status": "failed",
-      "http_status": 405,
-      "attempt": 1,
-      "timestamp": "2026-12-07T22:23:18.011398+00:00",
-      "notes": ""
-    },
-    {
-      "name": "Saasboilerplates",
-      "url": "https://saasboilerplates.dev/",
-      "status": "failed",
-      "http_status": 404,
-      "attempt": 1,
-      "timestamp": "2026-12-07T22:23:21.596334+00:00",
-      "notes": ""
-    },
-    {
-      "name": "Stakenova",
-      "url": "https://stakenova.fun/",
-      "status": "failed",
-      "http_status": 405,
-      "attempt": 1,
-      "timestamp": "2026-12-07T22:23:24.988494+00:00",
-      "notes": ""
-    },
-    {
-      "name": "Finance",
-      "url": "https://finance.wiki/",
-      "status": "failed",
-      "http_status": null,
-      "attempt": 3,
-      "timestamp": "2026-12-07T22:23:32.863030+00:00",
-      "notes": "Exceeded retries"
-    },
-    {
       "name": "Indievoice",
       "url": "https://indievoice.app/",
       "status": "success",
@@ -2792,12 +2342,462 @@
       "notes": ""
     },
     {
+      "name": "Freemiumai",
+      "url": "https://freemiumai.net",
+      "status": "failed",
+      "http_status": 404,
+      "attempt": 1,
+      "timestamp": "2026-12-15T05:52:17.081694+00:00",
+      "notes": ""
+    },
+    {
+      "name": "Aisourcehub",
+      "url": "https://aisourcehub.com/ai-tools",
+      "status": "failed",
+      "http_status": null,
+      "attempt": 3,
+      "timestamp": "2026-12-15T05:52:25.481517+00:00",
+      "notes": "Exceeded retries"
+    },
+    {
+      "name": "Aitoolsnetwork",
+      "url": "https://aitoolsnetwork.com",
+      "status": "failed",
+      "http_status": null,
+      "attempt": 3,
+      "timestamp": "2026-12-15T05:52:34.418137+00:00",
+      "notes": "Exceeded retries"
+    },
+    {
+      "name": "Nextgentools",
+      "url": "https://nextgentools.me",
+      "status": "success",
+      "http_status": 200,
+      "attempt": 1,
+      "timestamp": "2026-12-15T05:52:38.011890+00:00",
+      "notes": ""
+    },
+    {
+      "name": "Theaigeneration",
+      "url": "https://theaigeneration.com",
+      "status": "failed",
+      "http_status": 500,
+      "attempt": 1,
+      "timestamp": "2026-12-15T05:52:55.137275+00:00",
+      "notes": ""
+    },
+    {
+      "name": "Bigailist",
+      "url": "https://bigailist.com",
+      "status": "failed",
+      "http_status": 405,
+      "attempt": 1,
+      "timestamp": "2026-12-15T05:52:58.750375+00:00",
+      "notes": ""
+    },
+    {
+      "name": "Gptforthat",
+      "url": "https://gptforthat.com/discover",
+      "status": "failed",
+      "http_status": 404,
+      "attempt": 1,
+      "timestamp": "2026-12-15T05:53:04.147563+00:00",
+      "notes": ""
+    },
+    {
+      "name": "Aiagentsbase",
+      "url": "https://aiagentsbase.com",
+      "status": "failed",
+      "http_status": 405,
+      "attempt": 1,
+      "timestamp": "2026-12-15T05:53:08.550323+00:00",
+      "notes": ""
+    },
+    {
+      "name": "Aitoolscover",
+      "url": "https://aitoolscover.com",
+      "status": "failed",
+      "http_status": 405,
+      "attempt": 1,
+      "timestamp": "2026-12-15T05:53:12.173306+00:00",
+      "notes": ""
+    },
+    {
+      "name": "Woy",
+      "url": "https://woy.ai",
+      "status": "failed",
+      "http_status": 405,
+      "attempt": 1,
+      "timestamp": "2026-12-15T05:53:16.186758+00:00",
+      "notes": ""
+    },
+    {
+      "name": "Aidirs",
+      "url": "https://aidirs.org",
+      "status": "failed",
+      "http_status": 403,
+      "attempt": 1,
+      "timestamp": "2026-12-15T05:53:19.776714+00:00",
+      "notes": ""
+    },
+    {
+      "name": "Wtcraft",
+      "url": "https://wtcraft.com/",
+      "status": "failed",
+      "http_status": null,
+      "attempt": 3,
+      "timestamp": "2026-12-15T05:53:27.239661+00:00",
+      "notes": "Exceeded retries"
+    },
+    {
+      "name": "Theralist",
+      "url": "https://theralist.ca/",
+      "status": "failed",
+      "http_status": 403,
+      "attempt": 1,
+      "timestamp": "2026-12-15T05:53:31.023655+00:00",
+      "notes": ""
+    },
+    {
+      "name": "Topindie",
+      "url": "https://topindie.dev/",
+      "status": "failed",
+      "http_status": null,
+      "attempt": 3,
+      "timestamp": "2026-12-15T05:54:38.551119+00:00",
+      "notes": "Exceeded retries"
+    },
+    {
+      "name": "Dr",
+      "url": "https://dr.cchostvps.xyz/",
+      "status": "failed",
+      "http_status": null,
+      "attempt": 3,
+      "timestamp": "2026-12-15T05:54:46.713979+00:00",
+      "notes": "Exceeded retries"
+    },
+    {
+      "name": "Gocafehunt",
+      "url": "https://www.gocafehunt.com/",
+      "status": "failed",
+      "http_status": 403,
+      "attempt": 1,
+      "timestamp": "2026-12-15T05:54:51.207965+00:00",
+      "notes": ""
+    },
+    {
+      "name": "Testdev",
+      "url": "https://testdev.tools/",
+      "status": "failed",
+      "http_status": 404,
+      "attempt": 1,
+      "timestamp": "2026-12-15T05:54:55.114649+00:00",
+      "notes": ""
+    },
+    {
+      "name": "Linkvertex",
+      "url": "https://www.linkvertex.com/",
+      "status": "failed",
+      "http_status": 404,
+      "attempt": 1,
+      "timestamp": "2026-12-15T05:55:02.563863+00:00",
+      "notes": ""
+    },
+    {
+      "name": "Agentarius",
+      "url": "https://agentarius.ai/",
+      "status": "failed",
+      "http_status": 402,
+      "attempt": 1,
+      "timestamp": "2026-12-15T05:55:06.099109+00:00",
+      "notes": ""
+    },
+    {
+      "name": "Ugcpicks",
+      "url": "https://ugcpicks.com/",
+      "status": "failed",
+      "http_status": 405,
+      "attempt": 1,
+      "timestamp": "2026-12-15T05:55:09.756403+00:00",
+      "notes": ""
+    },
+    {
+      "name": "A2zdir",
+      "url": "https://www.a2zdir.com/",
+      "status": "failed",
+      "http_status": 404,
+      "attempt": 1,
+      "timestamp": "2026-12-15T05:55:14.862339+00:00",
+      "notes": ""
+    },
+    {
+      "name": "Dir",
+      "url": "https://www.dir.cx/",
+      "status": "failed",
+      "http_status": 404,
+      "attempt": 1,
+      "timestamp": "2026-12-15T05:55:21.917272+00:00",
+      "notes": ""
+    },
+    {
+      "name": "Brightlinksdirectory",
+      "url": "https://www.brightlinksdirectory.com/",
+      "status": "failed",
+      "http_status": 404,
+      "attempt": 1,
+      "timestamp": "2026-12-15T05:55:26.856298+00:00",
+      "notes": ""
+    },
+    {
+      "name": "Elitedir",
+      "url": "https://www.elitedir.com/",
+      "status": "failed",
+      "http_status": 404,
+      "attempt": 1,
+      "timestamp": "2026-12-15T05:55:32.332851+00:00",
+      "notes": ""
+    },
+    {
+      "name": "Katie",
+      "url": "https://katie.chat/",
+      "status": "failed",
+      "http_status": 405,
+      "attempt": 1,
+      "timestamp": "2026-12-15T05:55:36.944520+00:00",
+      "notes": ""
+    },
+    {
+      "name": "Mediaai",
+      "url": "https://www.mediaai.art/",
+      "status": "failed",
+      "http_status": 403,
+      "attempt": 1,
+      "timestamp": "2026-12-15T05:55:41.965015+00:00",
+      "notes": ""
+    },
+    {
+      "name": "Clawcloud",
+      "url": "https://clawcloud.im/",
+      "status": "failed",
+      "http_status": 404,
+      "attempt": 1,
+      "timestamp": "2026-12-15T05:55:46.129357+00:00",
+      "notes": ""
+    },
+    {
+      "name": "Ufind",
+      "url": "https://ufind.best/",
+      "status": "failed",
+      "http_status": 405,
+      "attempt": 1,
+      "timestamp": "2026-12-15T05:55:50.519573+00:00",
+      "notes": ""
+    },
+    {
+      "name": "Nuxtbase",
+      "url": "https://nuxtbase.com/",
+      "status": "failed",
+      "http_status": 405,
+      "attempt": 1,
+      "timestamp": "2026-12-15T05:55:54.187735+00:00",
+      "notes": ""
+    },
+    {
+      "name": "Shadcntemplates",
+      "url": "https://shadcntemplates.com/",
+      "status": "failed",
+      "http_status": 405,
+      "attempt": 1,
+      "timestamp": "2026-12-15T05:55:58.215718+00:00",
+      "notes": ""
+    },
+    {
+      "name": "Swhouses",
+      "url": "https://swhouses.com.br/",
+      "status": "failed",
+      "http_status": null,
+      "attempt": 3,
+      "timestamp": "2026-12-15T05:56:06.004656+00:00",
+      "notes": "Exceeded retries"
+    },
+    {
+      "name": "Coupon",
+      "url": "https://coupon.mkdirs.com/",
+      "status": "failed",
+      "http_status": null,
+      "attempt": 3,
+      "timestamp": "2026-12-15T05:56:13.551140+00:00",
+      "notes": "Exceeded retries"
+    },
+    {
+      "name": "Bestfreetools",
+      "url": "https://www.bestfreetools.io/",
+      "status": "failed",
+      "http_status": 405,
+      "attempt": 1,
+      "timestamp": "2026-12-15T05:56:17.611303+00:00",
+      "notes": ""
+    },
+    {
+      "name": "Prosaashub",
+      "url": "https://prosaashub.com/",
+      "status": "failed",
+      "http_status": null,
+      "attempt": 3,
+      "timestamp": "2026-12-15T05:56:25.442676+00:00",
+      "notes": "Exceeded retries"
+    },
+    {
+      "name": "Novavoice",
+      "url": "https://novavoice.app/",
+      "status": "failed",
+      "http_status": 404,
+      "attempt": 1,
+      "timestamp": "2026-12-15T05:56:29.140637+00:00",
+      "notes": ""
+    },
+    {
+      "name": "Tryhoudini",
+      "url": "https://www.tryhoudini.app/",
+      "status": "failed",
+      "http_status": null,
+      "attempt": 3,
+      "timestamp": "2026-12-15T05:56:36.665535+00:00",
+      "notes": "Exceeded retries"
+    },
+    {
+      "name": "Praneetbrar",
+      "url": "https://praneetbrar.com/backlink-marketplace",
+      "status": "failed",
+      "http_status": 405,
+      "attempt": 1,
+      "timestamp": "2026-12-15T05:56:41.005378+00:00",
+      "notes": ""
+    },
+    {
+      "name": "Onefreepage",
+      "url": "https://onefreepage.com/",
+      "status": "failed",
+      "http_status": 403,
+      "attempt": 1,
+      "timestamp": "2026-12-15T05:56:44.632545+00:00",
+      "notes": ""
+    },
+    {
+      "name": "Giftscraftschina",
+      "url": "https://giftscraftschina.com/",
+      "status": "failed",
+      "http_status": 404,
+      "attempt": 1,
+      "timestamp": "2026-12-15T05:56:49.637063+00:00",
+      "notes": ""
+    },
+    {
+      "name": "Scooparticles",
+      "url": "https://www.scooparticles.com/",
+      "status": "failed",
+      "http_status": 404,
+      "attempt": 1,
+      "timestamp": "2026-12-15T05:56:55.567525+00:00",
+      "notes": ""
+    },
+    {
+      "name": "Webuylandfast",
+      "url": "https://webuylandfast.com/",
+      "status": "failed",
+      "http_status": 404,
+      "attempt": 1,
+      "timestamp": "2026-12-15T05:57:00.311264+00:00",
+      "notes": ""
+    },
+    {
+      "name": "Perso",
+      "url": "https://perso.ai/",
+      "status": "failed",
+      "http_status": 405,
+      "attempt": 1,
+      "timestamp": "2026-12-15T05:57:05.481920+00:00",
+      "notes": ""
+    },
+    {
+      "name": "Backlinks List",
+      "url": "https://backlinks-list.com/",
+      "status": "failed",
+      "http_status": 200,
+      "attempt": 1,
+      "timestamp": "2026-12-15T05:57:09.944110+00:00",
+      "notes": ""
+    },
+    {
+      "name": "Saasboilerplate",
+      "url": "https://saasboilerplate.fr/",
+      "status": "failed",
+      "http_status": 403,
+      "attempt": 1,
+      "timestamp": "2026-12-15T05:57:13.763441+00:00",
+      "notes": ""
+    },
+    {
+      "name": "Opensourceboilerplates",
+      "url": "https://opensourceboilerplates.com/",
+      "status": "failed",
+      "http_status": 405,
+      "attempt": 1,
+      "timestamp": "2026-12-15T05:57:17.350273+00:00",
+      "notes": ""
+    },
+    {
+      "name": "Saascore",
+      "url": "https://saascore.com/",
+      "status": "failed",
+      "http_status": 405,
+      "attempt": 1,
+      "timestamp": "2026-12-15T05:57:21.311288+00:00",
+      "notes": ""
+    },
+    {
+      "name": "Topboilerplate",
+      "url": "https://topboilerplate.com/",
+      "status": "failed",
+      "http_status": 405,
+      "attempt": 1,
+      "timestamp": "2026-12-15T05:57:25.169572+00:00",
+      "notes": ""
+    },
+    {
+      "name": "Saasboilerplates",
+      "url": "https://saasboilerplates.dev/",
+      "status": "failed",
+      "http_status": 404,
+      "attempt": 1,
+      "timestamp": "2026-12-15T05:57:28.841078+00:00",
+      "notes": ""
+    },
+    {
+      "name": "Stakenova",
+      "url": "https://stakenova.fun/",
+      "status": "failed",
+      "http_status": 405,
+      "attempt": 1,
+      "timestamp": "2026-12-15T05:57:32.323245+00:00",
+      "notes": ""
+    },
+    {
+      "name": "Finance",
+      "url": "https://finance.wiki/",
+      "status": "failed",
+      "http_status": null,
+      "attempt": 3,
+      "timestamp": "2026-12-15T05:57:40.382243+00:00",
+      "notes": "Exceeded retries"
+    },
+    {
       "name": "Roxnation",
       "url": "https://roxnation.fr/",
       "status": "failed",
       "http_status": 404,
       "attempt": 1,
-      "timestamp": "2026-12-07T22:23:40.802029+00:00",
+      "timestamp": "2026-12-15T05:57:43.914036+00:00",
       "notes": ""
     },
     {
@@ -2806,7 +2806,7 @@
       "status": "failed",
       "http_status": null,
       "attempt": 3,
-      "timestamp": "2026-12-07T22:23:48.155951+00:00",
+      "timestamp": "2026-12-15T05:57:51.383774+00:00",
       "notes": "Exceeded retries"
     },
     {
@@ -2815,7 +2815,7 @@
       "status": "failed",
       "http_status": null,
       "attempt": 3,
-      "timestamp": "2026-12-07T22:23:56.243876+00:00",
+      "timestamp": "2026-12-15T05:57:58.850494+00:00",
       "notes": "Exceeded retries"
     },
     {
@@ -2824,7 +2824,7 @@
       "status": "failed",
       "http_status": 405,
       "attempt": 1,
-      "timestamp": "2026-12-07T22:23:59.647960+00:00",
+      "timestamp": "2026-12-15T05:58:02.699351+00:00",
       "notes": ""
     },
     {
@@ -2833,7 +2833,7 @@
       "status": "failed",
       "http_status": 405,
       "attempt": 1,
-      "timestamp": "2026-12-07T22:24:07.028013+00:00",
+      "timestamp": "2026-12-15T05:58:10.017065+00:00",
       "notes": ""
     },
     {
@@ -2842,7 +2842,7 @@
       "status": "failed",
       "http_status": 405,
       "attempt": 1,
-      "timestamp": "2026-12-07T22:24:10.712439+00:00",
+      "timestamp": "2026-12-15T05:58:13.766365+00:00",
       "notes": ""
     },
     {
@@ -2851,7 +2851,7 @@
       "status": "failed",
       "http_status": 404,
       "attempt": 1,
-      "timestamp": "2026-12-07T22:24:17.823742+00:00",
+      "timestamp": "2026-12-15T05:58:45.134077+00:00",
       "notes": ""
     },
     {
@@ -2860,7 +2860,7 @@
       "status": "failed",
       "http_status": null,
       "attempt": 3,
-      "timestamp": "2026-12-07T22:24:25.305291+00:00",
+      "timestamp": "2026-12-15T05:58:53.338212+00:00",
       "notes": "Exceeded retries"
     },
     {
@@ -2869,7 +2869,7 @@
       "status": "failed",
       "http_status": 522,
       "attempt": 1,
-      "timestamp": "2026-12-07T22:25:08.553104+00:00",
+      "timestamp": "2026-12-15T05:59:36.086508+00:00",
       "notes": ""
     },
     {
@@ -2878,7 +2878,7 @@
       "status": "failed",
       "http_status": null,
       "attempt": 3,
-      "timestamp": "2026-12-07T22:25:20.267737+00:00",
+      "timestamp": "2026-12-15T05:59:48.189553+00:00",
       "notes": "Exceeded retries"
     },
     {
@@ -2887,7 +2887,7 @@
       "status": "failed",
       "http_status": null,
       "attempt": 3,
-      "timestamp": "2026-12-07T22:25:27.967326+00:00",
+      "timestamp": "2026-12-15T05:59:55.760083+00:00",
       "notes": "Exceeded retries"
     },
     {
@@ -2896,7 +2896,7 @@
       "status": "failed",
       "http_status": 404,
       "attempt": 1,
-      "timestamp": "2026-12-07T22:25:31.849148+00:00",
+      "timestamp": "2026-12-15T05:59:59.610590+00:00",
       "notes": ""
     },
     {
@@ -2905,7 +2905,7 @@
       "status": "failed",
       "http_status": 405,
       "attempt": 1,
-      "timestamp": "2026-12-07T22:25:35.963967+00:00",
+      "timestamp": "2026-12-15T06:00:03.525517+00:00",
       "notes": ""
     },
     {
@@ -2914,7 +2914,7 @@
       "status": "failed",
       "http_status": 403,
       "attempt": 1,
-      "timestamp": "2026-12-07T22:25:39.627292+00:00",
+      "timestamp": "2026-12-15T06:00:07.075252+00:00",
       "notes": ""
     },
     {
@@ -2923,16 +2923,16 @@
       "status": "failed",
       "http_status": 404,
       "attempt": 1,
-      "timestamp": "2026-12-07T22:25:43.785625+00:00",
+      "timestamp": "2026-12-15T06:00:11.468961+00:00",
       "notes": ""
     },
     {
       "name": "Creator",
       "url": "https://creator.supply",
       "status": "failed",
-      "http_status": 405,
+      "http_status": 404,
       "attempt": 1,
-      "timestamp": "2026-12-07T22:25:47.447150+00:00",
+      "timestamp": "2026-12-15T06:00:15.360591+00:00",
       "notes": ""
     },
     {
@@ -2941,7 +2941,7 @@
       "status": "failed",
       "http_status": 200,
       "attempt": 1,
-      "timestamp": "2026-12-07T22:25:51.911736+00:00",
+      "timestamp": "2026-12-15T06:00:19.531775+00:00",
       "notes": ""
     },
     {
@@ -2950,7 +2950,7 @@
       "status": "failed",
       "http_status": 403,
       "attempt": 1,
-      "timestamp": "2026-12-07T22:25:55.731487+00:00",
+      "timestamp": "2026-12-15T06:00:23.385711+00:00",
       "notes": ""
     },
     {
@@ -2959,7 +2959,7 @@
       "status": "failed",
       "http_status": 404,
       "attempt": 1,
-      "timestamp": "2026-12-07T22:25:59.753717+00:00",
+      "timestamp": "2026-12-15T06:00:27.528989+00:00",
       "notes": ""
     },
     {
@@ -2968,7 +2968,7 @@
       "status": "failed",
       "http_status": 429,
       "attempt": 1,
-      "timestamp": "2026-12-07T22:27:14.359825+00:00",
+      "timestamp": "2026-12-15T06:01:42.902498+00:00",
       "notes": ""
     },
     {
@@ -2977,7 +2977,7 @@
       "status": "failed",
       "http_status": 403,
       "attempt": 1,
-      "timestamp": "2026-12-07T22:27:17.668827+00:00",
+      "timestamp": "2026-12-15T06:01:46.370226+00:00",
       "notes": ""
     },
     {
@@ -2986,7 +2986,7 @@
       "status": "failed",
       "http_status": 200,
       "attempt": 1,
-      "timestamp": "2026-12-07T22:27:21.854260+00:00",
+      "timestamp": "2026-12-15T06:01:50.500656+00:00",
       "notes": ""
     },
     {
@@ -2995,7 +2995,7 @@
       "status": "failed",
       "http_status": 404,
       "attempt": 1,
-      "timestamp": "2026-12-07T22:27:25.410737+00:00",
+      "timestamp": "2026-12-15T06:01:55.293208+00:00",
       "notes": ""
     },
     {
@@ -3004,7 +3004,7 @@
       "status": "failed",
       "http_status": 405,
       "attempt": 1,
-      "timestamp": "2026-12-07T22:27:28.828038+00:00",
+      "timestamp": "2026-12-15T06:01:59.030884+00:00",
       "notes": ""
     },
     {
@@ -3013,7 +3013,7 @@
       "status": "failed",
       "http_status": 403,
       "attempt": 1,
-      "timestamp": "2026-12-07T22:27:36.120497+00:00",
+      "timestamp": "2026-12-15T06:02:06.516184+00:00",
       "notes": ""
     },
     {
@@ -3022,7 +3022,7 @@
       "status": "failed",
       "http_status": 404,
       "attempt": 1,
-      "timestamp": "2026-12-07T22:27:48.511357+00:00",
+      "timestamp": "2026-12-15T06:02:19.447881+00:00",
       "notes": ""
     },
     {
@@ -3031,7 +3031,7 @@
       "status": "failed",
       "http_status": 404,
       "attempt": 1,
-      "timestamp": "2026-12-07T22:27:52.210234+00:00",
+      "timestamp": "2026-12-15T06:02:23.533008+00:00",
       "notes": ""
     },
     {
@@ -3040,7 +3040,7 @@
       "status": "failed",
       "http_status": 404,
       "attempt": 1,
-      "timestamp": "2026-12-07T22:27:56.781461+00:00",
+      "timestamp": "2026-12-15T06:02:28.366788+00:00",
       "notes": ""
     },
     {
@@ -3049,7 +3049,7 @@
       "status": "failed",
       "http_status": 404,
       "attempt": 1,
-      "timestamp": "2026-12-07T22:28:02.157618+00:00",
+      "timestamp": "2026-12-15T06:02:33.743092+00:00",
       "notes": ""
     },
     {
@@ -3058,7 +3058,7 @@
       "status": "failed",
       "http_status": null,
       "attempt": 3,
-      "timestamp": "2026-12-07T22:28:09.667108+00:00",
+      "timestamp": "2026-12-15T06:02:41.618734+00:00",
       "notes": "Exceeded retries"
     },
     {
@@ -3067,7 +3067,7 @@
       "status": "failed",
       "http_status": 405,
       "attempt": 1,
-      "timestamp": "2026-12-07T22:28:13.639391+00:00",
+      "timestamp": "2026-12-15T06:02:45.217052+00:00",
       "notes": ""
     },
     {
@@ -3075,8 +3075,8 @@
       "url": "https://lunadio.com",
       "status": "failed",
       "http_status": 404,
-      "attempt": 2,
-      "timestamp": "2026-12-07T22:28:52.246307+00:00",
+      "attempt": 1,
+      "timestamp": "2026-12-15T06:03:01.746021+00:00",
       "notes": ""
     },
     {
@@ -3085,7 +3085,7 @@
       "status": "failed",
       "http_status": 405,
       "attempt": 1,
-      "timestamp": "2026-12-07T22:28:59.873661+00:00",
+      "timestamp": "2026-12-15T06:03:09.034292+00:00",
       "notes": ""
     },
     {
@@ -3094,7 +3094,7 @@
       "status": "failed",
       "http_status": 404,
       "attempt": 1,
-      "timestamp": "2026-12-07T22:29:08.052465+00:00",
+      "timestamp": "2026-12-15T06:03:17.275632+00:00",
       "notes": ""
     },
     {
@@ -3103,7 +3103,7 @@
       "status": "failed",
       "http_status": 200,
       "attempt": 1,
-      "timestamp": "2026-12-07T22:29:12.387887+00:00",
+      "timestamp": "2026-12-15T06:03:21.499533+00:00",
       "notes": ""
     },
     {
@@ -3112,7 +3112,7 @@
       "status": "failed",
       "http_status": 405,
       "attempt": 1,
-      "timestamp": "2026-12-07T22:29:16.087160+00:00",
+      "timestamp": "2026-12-15T06:03:25.131212+00:00",
       "notes": ""
     },
     {
@@ -3121,7 +3121,7 @@
       "status": "failed",
       "http_status": null,
       "attempt": 3,
-      "timestamp": "2026-12-07T22:29:48.993194+00:00",
+      "timestamp": "2026-12-15T06:03:54.098293+00:00",
       "notes": "Exceeded retries"
     },
     {
@@ -3130,7 +3130,7 @@
       "status": "failed",
       "http_status": 520,
       "attempt": 1,
-      "timestamp": "2026-12-07T22:29:53.662594+00:00",
+      "timestamp": "2026-12-15T06:03:59.163403+00:00",
       "notes": ""
     },
     {
@@ -3139,7 +3139,7 @@
       "status": "failed",
       "http_status": 404,
       "attempt": 1,
-      "timestamp": "2026-12-07T22:30:01.177103+00:00",
+      "timestamp": "2026-12-15T06:04:07.179835+00:00",
       "notes": ""
     },
     {
@@ -3148,7 +3148,7 @@
       "status": "failed",
       "http_status": 404,
       "attempt": 1,
-      "timestamp": "2026-12-07T22:30:04.944560+00:00",
+      "timestamp": "2026-12-15T06:04:10.930049+00:00",
       "notes": ""
     },
     {
@@ -3157,7 +3157,7 @@
       "status": "failed",
       "http_status": 200,
       "attempt": 1,
-      "timestamp": "2026-12-07T22:30:08.458577+00:00",
+      "timestamp": "2026-12-15T06:04:14.653046+00:00",
       "notes": ""
     },
     {
@@ -3166,7 +3166,7 @@
       "status": "failed",
       "http_status": 403,
       "attempt": 1,
-      "timestamp": "2026-12-07T22:30:22.097928+00:00",
+      "timestamp": "2026-12-15T06:04:29.620309+00:00",
       "notes": ""
     },
     {
@@ -3175,7 +3175,7 @@
       "status": "failed",
       "http_status": null,
       "attempt": 3,
-      "timestamp": "2026-12-07T22:30:29.666749+00:00",
+      "timestamp": "2026-12-15T06:04:37.460714+00:00",
       "notes": "Exceeded retries"
     },
     {
@@ -3184,7 +3184,7 @@
       "status": "failed",
       "http_status": null,
       "attempt": 3,
-      "timestamp": "2026-12-07T22:30:37.028383+00:00",
+      "timestamp": "2026-12-15T06:04:45.133288+00:00",
       "notes": "Exceeded retries"
     },
     {
@@ -3193,7 +3193,7 @@
       "status": "failed",
       "http_status": 405,
       "attempt": 1,
-      "timestamp": "2026-12-07T22:30:40.792948+00:00",
+      "timestamp": "2026-12-15T06:04:48.704572+00:00",
       "notes": ""
     },
     {
@@ -3202,7 +3202,7 @@
       "status": "failed",
       "http_status": 405,
       "attempt": 1,
-      "timestamp": "2026-12-07T22:30:48.069637+00:00",
+      "timestamp": "2026-12-15T06:04:56.036054+00:00",
       "notes": ""
     },
     {
@@ -3211,7 +3211,7 @@
       "status": "failed",
       "http_status": null,
       "attempt": 3,
-      "timestamp": "2026-12-07T22:31:32.944772+00:00",
+      "timestamp": "2026-12-15T06:05:40.633618+00:00",
       "notes": "Exceeded retries"
     },
     {
@@ -3220,7 +3220,7 @@
       "status": "failed",
       "http_status": 526,
       "attempt": 1,
-      "timestamp": "2026-12-07T22:31:36.801204+00:00",
+      "timestamp": "2026-12-15T06:05:44.294373+00:00",
       "notes": ""
     },
     {
@@ -3229,7 +3229,7 @@
       "status": "failed",
       "http_status": 404,
       "attempt": 1,
-      "timestamp": "2026-12-07T22:31:40.630058+00:00",
+      "timestamp": "2026-12-15T06:05:48.517929+00:00",
       "notes": ""
     },
     {
@@ -3238,7 +3238,7 @@
       "status": "failed",
       "http_status": 403,
       "attempt": 1,
-      "timestamp": "2026-12-07T22:31:44.092867+00:00",
+      "timestamp": "2026-12-15T06:05:52.070956+00:00",
       "notes": ""
     },
     {
@@ -3247,7 +3247,7 @@
       "status": "failed",
       "http_status": null,
       "attempt": 3,
-      "timestamp": "2026-12-07T22:31:51.903775+00:00",
+      "timestamp": "2026-12-15T06:05:59.725891+00:00",
       "notes": "Exceeded retries"
     },
     {
@@ -3256,7 +3256,7 @@
       "status": "failed",
       "http_status": 403,
       "attempt": 1,
-      "timestamp": "2026-12-07T22:31:58.853607+00:00",
+      "timestamp": "2026-12-15T06:06:06.729730+00:00",
       "notes": ""
     },
     {
@@ -3265,7 +3265,7 @@
       "status": "failed",
       "http_status": 200,
       "attempt": 1,
-      "timestamp": "2026-12-07T22:32:02.322515+00:00",
+      "timestamp": "2026-12-15T06:06:10.330026+00:00",
       "notes": ""
     },
     {
@@ -3274,7 +3274,7 @@
       "status": "failed",
       "http_status": null,
       "attempt": 3,
-      "timestamp": "2026-12-07T22:32:09.693232+00:00",
+      "timestamp": "2026-12-15T06:06:17.758977+00:00",
       "notes": "Exceeded retries"
     },
     {
@@ -3283,7 +3283,7 @@
       "status": "failed",
       "http_status": 405,
       "attempt": 1,
-      "timestamp": "2026-12-07T22:32:13.382640+00:00",
+      "timestamp": "2026-12-15T06:06:21.542676+00:00",
       "notes": ""
     },
     {
@@ -3292,7 +3292,7 @@
       "status": "failed",
       "http_status": null,
       "attempt": 3,
-      "timestamp": "2026-12-07T22:32:24.312035+00:00",
+      "timestamp": "2026-12-15T06:06:32.905774+00:00",
       "notes": "Exceeded retries"
     },
     {
@@ -3301,7 +3301,7 @@
       "status": "failed",
       "http_status": 405,
       "attempt": 1,
-      "timestamp": "2026-12-07T22:32:31.910889+00:00",
+      "timestamp": "2026-12-15T06:06:40.859092+00:00",
       "notes": ""
     },
     {
@@ -3310,7 +3310,7 @@
       "status": "failed",
       "http_status": 404,
       "attempt": 1,
-      "timestamp": "2026-12-07T22:32:35.711810+00:00",
+      "timestamp": "2026-12-15T06:06:44.748601+00:00",
       "notes": ""
     },
     {
@@ -3319,7 +3319,7 @@
       "status": "failed",
       "http_status": null,
       "attempt": 3,
-      "timestamp": "2026-12-07T22:32:47.204903+00:00",
+      "timestamp": "2026-12-15T06:06:56.850495+00:00",
       "notes": "Exceeded retries"
     },
     {
@@ -3328,7 +3328,7 @@
       "status": "failed",
       "http_status": 404,
       "attempt": 1,
-      "timestamp": "2026-12-07T22:32:50.896404+00:00",
+      "timestamp": "2026-12-15T06:07:00.963097+00:00",
       "notes": ""
     },
     {
@@ -3337,7 +3337,7 @@
       "status": "failed",
       "http_status": 403,
       "attempt": 1,
-      "timestamp": "2026-12-07T22:32:54.514368+00:00",
+      "timestamp": "2026-12-15T06:07:04.408367+00:00",
       "notes": ""
     },
     {
@@ -3346,7 +3346,7 @@
       "status": "failed",
       "http_status": 403,
       "attempt": 1,
-      "timestamp": "2026-12-07T22:32:58.559940+00:00",
+      "timestamp": "2026-12-15T06:07:08.144096+00:00",
       "notes": ""
     },
     {
@@ -3355,7 +3355,7 @@
       "status": "failed",
       "http_status": null,
       "attempt": 3,
-      "timestamp": "2026-12-07T22:33:10.407709+00:00",
+      "timestamp": "2026-12-15T06:07:24.599199+00:00",
       "notes": "Exceeded retries"
     },
     {
@@ -3364,7 +3364,7 @@
       "status": "failed",
       "http_status": 404,
       "attempt": 1,
-      "timestamp": "2026-12-07T22:33:15.031013+00:00",
+      "timestamp": "2026-12-15T06:07:30.252342+00:00",
       "notes": ""
     },
     {
@@ -3373,7 +3373,7 @@
       "status": "failed",
       "http_status": 404,
       "attempt": 1,
-      "timestamp": "2026-12-07T22:33:18.991842+00:00",
+      "timestamp": "2026-12-15T06:07:34.235928+00:00",
       "notes": ""
     },
     {
@@ -3382,7 +3382,7 @@
       "status": "failed",
       "http_status": 405,
       "attempt": 1,
-      "timestamp": "2026-12-07T22:33:22.584675+00:00",
+      "timestamp": "2026-12-15T06:07:38.088604+00:00",
       "notes": ""
     },
     {
@@ -3391,7 +3391,7 @@
       "status": "failed",
       "http_status": 405,
       "attempt": 1,
-      "timestamp": "2026-12-07T22:33:30.369580+00:00",
+      "timestamp": "2026-12-15T06:08:49.912180+00:00",
       "notes": ""
     },
     {
@@ -3400,7 +3400,7 @@
       "status": "failed",
       "http_status": 200,
       "attempt": 1,
-      "timestamp": "2026-12-07T22:33:34.163727+00:00",
+      "timestamp": "2026-12-15T06:08:53.920468+00:00",
       "notes": ""
     },
     {
@@ -3409,7 +3409,7 @@
       "status": "failed",
       "http_status": 403,
       "attempt": 1,
-      "timestamp": "2026-12-07T22:33:45.635506+00:00",
+      "timestamp": "2026-12-15T06:09:05.732382+00:00",
       "notes": ""
     },
     {
@@ -3418,7 +3418,7 @@
       "status": "failed",
       "http_status": 403,
       "attempt": 1,
-      "timestamp": "2026-12-07T22:33:49.235421+00:00",
+      "timestamp": "2026-12-15T06:09:09.267884+00:00",
       "notes": ""
     },
     {
@@ -3427,7 +3427,7 @@
       "status": "failed",
       "http_status": null,
       "attempt": 3,
-      "timestamp": "2026-12-07T22:34:56.614950+00:00",
+      "timestamp": "2026-12-15T06:10:16.791150+00:00",
       "notes": "Exceeded retries"
     },
     {
@@ -3436,7 +3436,7 @@
       "status": "failed",
       "http_status": 404,
       "attempt": 1,
-      "timestamp": "2026-12-07T22:35:00.856563+00:00",
+      "timestamp": "2026-12-15T06:10:21.751480+00:00",
       "notes": ""
     },
     {
@@ -3445,7 +3445,7 @@
       "status": "failed",
       "http_status": 403,
       "attempt": 1,
-      "timestamp": "2026-12-07T22:35:04.198221+00:00",
+      "timestamp": "2026-12-15T06:10:25.184650+00:00",
       "notes": ""
     },
     {
@@ -3454,7 +3454,7 @@
       "status": "failed",
       "http_status": 404,
       "attempt": 1,
-      "timestamp": "2026-12-07T22:35:07.631993+00:00",
+      "timestamp": "2026-12-15T06:10:28.973903+00:00",
       "notes": ""
     },
     {
@@ -3463,7 +3463,7 @@
       "status": "failed",
       "http_status": 403,
       "attempt": 1,
-      "timestamp": "2026-12-07T22:35:11.465957+00:00",
+      "timestamp": "2026-12-15T06:10:32.757856+00:00",
       "notes": ""
     },
     {
@@ -3472,7 +3472,7 @@
       "status": "failed",
       "http_status": 403,
       "attempt": 1,
-      "timestamp": "2026-12-07T22:35:14.838140+00:00",
+      "timestamp": "2026-12-15T06:10:36.337715+00:00",
       "notes": ""
     },
     {
@@ -3481,7 +3481,7 @@
       "status": "failed",
       "http_status": 404,
       "attempt": 1,
-      "timestamp": "2026-12-07T22:35:19.429987+00:00",
+      "timestamp": "2026-12-15T06:10:41.261923+00:00",
       "notes": ""
     },
     {
@@ -3490,7 +3490,7 @@
       "status": "failed",
       "http_status": 403,
       "attempt": 1,
-      "timestamp": "2026-12-07T22:35:23.306634+00:00",
+      "timestamp": "2026-12-15T06:10:44.911252+00:00",
       "notes": ""
     },
     {
@@ -3499,7 +3499,7 @@
       "status": "failed",
       "http_status": 429,
       "attempt": 1,
-      "timestamp": "2026-12-07T22:35:26.843180+00:00",
+      "timestamp": "2026-12-15T06:10:48.531838+00:00",
       "notes": ""
     },
     {
@@ -3508,7 +3508,7 @@
       "status": "failed",
       "http_status": 403,
       "attempt": 1,
-      "timestamp": "2026-12-07T22:35:30.458803+00:00",
+      "timestamp": "2026-12-15T06:10:51.991679+00:00",
       "notes": ""
     },
     {
@@ -3517,16 +3517,16 @@
       "status": "failed",
       "http_status": 404,
       "attempt": 1,
-      "timestamp": "2026-12-07T22:35:34.502010+00:00",
+      "timestamp": "2026-12-15T06:10:55.949202+00:00",
       "notes": ""
     },
     {
       "name": "Saasworthy",
       "url": "https://saasworthy.com/",
       "status": "failed",
-      "http_status": 200,
+      "http_status": 403,
       "attempt": 1,
-      "timestamp": "2026-12-07T22:35:38.093454+00:00",
+      "timestamp": "2026-12-15T06:10:59.358268+00:00",
       "notes": ""
     },
     {
@@ -3535,7 +3535,7 @@
       "status": "failed",
       "http_status": 403,
       "attempt": 1,
-      "timestamp": "2026-12-07T22:35:41.548669+00:00",
+      "timestamp": "2026-12-15T06:11:03.118778+00:00",
       "notes": ""
     },
     {
@@ -3544,7 +3544,7 @@
       "status": "failed",
       "http_status": 404,
       "attempt": 1,
-      "timestamp": "2026-12-07T22:35:45.791410+00:00",
+      "timestamp": "2026-12-15T06:11:07.730215+00:00",
       "notes": ""
     },
     {
@@ -3553,7 +3553,7 @@
       "status": "failed",
       "http_status": 403,
       "attempt": 1,
-      "timestamp": "2026-12-07T22:35:49.220025+00:00",
+      "timestamp": "2026-12-15T06:11:11.196930+00:00",
       "notes": ""
     },
     {
@@ -3562,7 +3562,7 @@
       "status": "failed",
       "http_status": 404,
       "attempt": 1,
-      "timestamp": "2026-12-07T22:35:53.015297+00:00",
+      "timestamp": "2026-12-15T06:11:15.147705+00:00",
       "notes": ""
     },
     {
@@ -3571,7 +3571,7 @@
       "status": "failed",
       "http_status": 405,
       "attempt": 1,
-      "timestamp": "2026-12-07T22:35:57.112531+00:00",
+      "timestamp": "2026-12-15T06:11:18.835355+00:00",
       "notes": ""
     },
     {
@@ -3580,7 +3580,7 @@
       "status": "failed",
       "http_status": 522,
       "attempt": 1,
-      "timestamp": "2026-12-07T22:36:39.476910+00:00",
+      "timestamp": "2026-12-15T06:12:01.706197+00:00",
       "notes": ""
     },
     {
@@ -3589,7 +3589,7 @@
       "status": "failed",
       "http_status": 403,
       "attempt": 1,
-      "timestamp": "2026-12-07T22:36:43.329309+00:00",
+      "timestamp": "2026-12-15T06:12:05.586835+00:00",
       "notes": ""
     },
     {
@@ -3598,7 +3598,7 @@
       "status": "failed",
       "http_status": 405,
       "attempt": 1,
-      "timestamp": "2026-12-07T22:36:46.862033+00:00",
+      "timestamp": "2026-12-15T06:12:09.381305+00:00",
       "notes": ""
     },
     {
@@ -3607,7 +3607,7 @@
       "status": "failed",
       "http_status": 403,
       "attempt": 1,
-      "timestamp": "2026-12-07T22:36:50.221256+00:00",
+      "timestamp": "2026-12-15T06:12:12.800300+00:00",
       "notes": ""
     },
     {
@@ -3616,7 +3616,7 @@
       "status": "failed",
       "http_status": 404,
       "attempt": 1,
-      "timestamp": "2026-12-07T22:36:54.501054+00:00",
+      "timestamp": "2026-12-15T06:12:16.661564+00:00",
       "notes": ""
     },
     {
@@ -3625,7 +3625,7 @@
       "status": "failed",
       "http_status": 404,
       "attempt": 1,
-      "timestamp": "2026-12-07T22:36:58.307086+00:00",
+      "timestamp": "2026-12-15T06:12:20.652578+00:00",
       "notes": ""
     },
     {
@@ -3634,7 +3634,7 @@
       "status": "failed",
       "http_status": 403,
       "attempt": 1,
-      "timestamp": "2026-12-07T22:37:01.684198+00:00",
+      "timestamp": "2026-12-15T06:12:24.190646+00:00",
       "notes": ""
     },
     {
@@ -3643,7 +3643,7 @@
       "status": "failed",
       "http_status": null,
       "attempt": 3,
-      "timestamp": "2026-12-07T22:37:10.005706+00:00",
+      "timestamp": "2026-12-15T06:12:32.704401+00:00",
       "notes": "Exceeded retries"
     },
     {
@@ -3652,7 +3652,7 @@
       "status": "failed",
       "http_status": 404,
       "attempt": 1,
-      "timestamp": "2026-12-07T22:37:17.018815+00:00",
+      "timestamp": "2026-12-15T06:12:37.098911+00:00",
       "notes": ""
     },
     {
@@ -3661,7 +3661,7 @@
       "status": "failed",
       "http_status": 523,
       "attempt": 1,
-      "timestamp": "2026-12-07T22:37:27.181142+00:00",
+      "timestamp": "2026-12-15T06:12:44.060874+00:00",
       "notes": ""
     },
     {
@@ -3670,7 +3670,7 @@
       "status": "failed",
       "http_status": 405,
       "attempt": 1,
-      "timestamp": "2026-12-07T22:37:31.532817+00:00",
+      "timestamp": "2026-12-15T06:12:49.087760+00:00",
       "notes": ""
     },
     {
@@ -3679,7 +3679,7 @@
       "status": "failed",
       "http_status": 404,
       "attempt": 1,
-      "timestamp": "2026-12-07T22:37:36.279307+00:00",
+      "timestamp": "2026-12-15T06:12:53.178458+00:00",
       "notes": ""
     },
     {
@@ -3688,7 +3688,7 @@
       "status": "failed",
       "http_status": 404,
       "attempt": 1,
-      "timestamp": "2026-12-07T22:37:41.669920+00:00",
+      "timestamp": "2026-12-15T06:12:58.928631+00:00",
       "notes": ""
     },
     {
@@ -3697,16 +3697,7 @@
       "status": "failed",
       "http_status": 404,
       "attempt": 1,
-      "timestamp": "2026-12-07T22:37:48.159933+00:00",
-      "notes": ""
-    },
-    {
-      "name": "Library",
-      "url": "https://library.phygital.plus/",
-      "status": "failed",
-      "http_status": 405,
-      "attempt": 1,
-      "timestamp": "2026-12-07T22:37:52.448065+00:00",
+      "timestamp": "2026-12-15T06:13:05.517996+00:00",
       "notes": ""
     },
     {
@@ -3715,7 +3706,7 @@
       "status": "failed",
       "http_status": 404,
       "attempt": 1,
-      "timestamp": "2026-12-07T22:37:57.085031+00:00",
+      "timestamp": "2026-12-15T06:13:15.818276+00:00",
       "notes": ""
     },
     {
@@ -3724,7 +3715,7 @@
       "status": "failed",
       "http_status": 405,
       "attempt": 1,
-      "timestamp": "2026-12-07T22:38:00.675073+00:00",
+      "timestamp": "2026-12-15T06:13:19.982851+00:00",
       "notes": ""
     },
     {
@@ -3733,7 +3724,7 @@
       "status": "failed",
       "http_status": 403,
       "attempt": 1,
-      "timestamp": "2026-12-07T22:38:04.140922+00:00",
+      "timestamp": "2026-12-15T06:13:23.501256+00:00",
       "notes": ""
     },
     {
@@ -3742,7 +3733,7 @@
       "status": "failed",
       "http_status": 405,
       "attempt": 1,
-      "timestamp": "2026-12-07T22:38:07.807903+00:00",
+      "timestamp": "2026-12-15T06:13:27.318019+00:00",
       "notes": ""
     },
     {
@@ -3751,7 +3742,7 @@
       "status": "failed",
       "http_status": null,
       "attempt": 3,
-      "timestamp": "2026-12-07T22:39:15.222089+00:00",
+      "timestamp": "2026-12-15T06:14:35.021090+00:00",
       "notes": "Exceeded retries"
     },
     {
@@ -3760,7 +3751,7 @@
       "status": "failed",
       "http_status": null,
       "attempt": 3,
-      "timestamp": "2026-12-07T22:39:23.436334+00:00",
+      "timestamp": "2026-12-15T06:14:42.860554+00:00",
       "notes": "Exceeded retries"
     },
     {
@@ -3769,7 +3760,7 @@
       "status": "failed",
       "http_status": 404,
       "attempt": 1,
-      "timestamp": "2026-12-07T22:39:27.945167+00:00",
+      "timestamp": "2026-12-15T06:14:47.647981+00:00",
       "notes": ""
     },
     {
@@ -3778,7 +3769,7 @@
       "status": "failed",
       "http_status": 405,
       "attempt": 1,
-      "timestamp": "2026-12-07T22:39:31.585154+00:00",
+      "timestamp": "2026-12-15T06:14:51.492320+00:00",
       "notes": ""
     },
     {
@@ -3787,7 +3778,7 @@
       "status": "failed",
       "http_status": 404,
       "attempt": 1,
-      "timestamp": "2026-12-07T22:39:36.282512+00:00",
+      "timestamp": "2026-12-15T06:14:55.966546+00:00",
       "notes": ""
     },
     {
@@ -3796,7 +3787,7 @@
       "status": "failed",
       "http_status": 405,
       "attempt": 1,
-      "timestamp": "2026-12-07T22:39:40.013889+00:00",
+      "timestamp": "2026-12-15T06:15:00.172687+00:00",
       "notes": ""
     },
     {
@@ -3805,7 +3796,7 @@
       "status": "failed",
       "http_status": 404,
       "attempt": 1,
-      "timestamp": "2026-12-07T22:39:45.790249+00:00",
+      "timestamp": "2026-12-15T06:15:06.713949+00:00",
       "notes": ""
     },
     {
@@ -3814,7 +3805,7 @@
       "status": "failed",
       "http_status": 404,
       "attempt": 1,
-      "timestamp": "2026-12-07T22:39:51.428915+00:00",
+      "timestamp": "2026-12-15T06:15:12.909460+00:00",
       "notes": ""
     },
     {
@@ -3823,7 +3814,7 @@
       "status": "failed",
       "http_status": 520,
       "attempt": 1,
-      "timestamp": "2026-12-07T22:40:05.244400+00:00",
+      "timestamp": "2026-12-15T06:15:26.073217+00:00",
       "notes": ""
     },
     {
@@ -3832,7 +3823,7 @@
       "status": "failed",
       "http_status": 404,
       "attempt": 1,
-      "timestamp": "2026-12-07T22:40:09.502343+00:00",
+      "timestamp": "2026-12-15T06:15:30.090503+00:00",
       "notes": ""
     },
     {
@@ -3841,7 +3832,7 @@
       "status": "failed",
       "http_status": 404,
       "attempt": 1,
-      "timestamp": "2026-12-07T22:40:13.002672+00:00",
+      "timestamp": "2026-12-15T06:15:34.013250+00:00",
       "notes": ""
     },
     {
@@ -3850,7 +3841,7 @@
       "status": "failed",
       "http_status": 405,
       "attempt": 1,
-      "timestamp": "2026-12-07T22:40:17.592008+00:00",
+      "timestamp": "2026-12-15T06:15:38.639641+00:00",
       "notes": ""
     },
     {
@@ -3859,7 +3850,7 @@
       "status": "failed",
       "http_status": 405,
       "attempt": 1,
-      "timestamp": "2026-12-07T22:40:21.606920+00:00",
+      "timestamp": "2026-12-15T06:15:42.662020+00:00",
       "notes": ""
     },
     {
@@ -3868,7 +3859,7 @@
       "status": "failed",
       "http_status": null,
       "attempt": 3,
-      "timestamp": "2026-12-07T22:40:29.191235+00:00",
+      "timestamp": "2026-12-15T06:15:50.348519+00:00",
       "notes": "Exceeded retries"
     },
     {
@@ -3877,7 +3868,7 @@
       "status": "failed",
       "http_status": null,
       "attempt": 3,
-      "timestamp": "2026-12-07T22:40:38.779418+00:00",
+      "timestamp": "2026-12-15T06:15:58.932972+00:00",
       "notes": "Exceeded retries"
     },
     {
@@ -3886,7 +3877,7 @@
       "status": "failed",
       "http_status": 405,
       "attempt": 1,
-      "timestamp": "2026-12-07T22:40:42.787408+00:00",
+      "timestamp": "2026-12-15T06:16:02.894421+00:00",
       "notes": ""
     },
     {
@@ -3895,7 +3886,7 @@
       "status": "failed",
       "http_status": 404,
       "attempt": 1,
-      "timestamp": "2026-12-07T22:40:48.203564+00:00",
+      "timestamp": "2026-12-15T06:16:07.926015+00:00",
       "notes": ""
     },
     {
@@ -3904,16 +3895,16 @@
       "status": "failed",
       "http_status": 404,
       "attempt": 1,
-      "timestamp": "2026-12-07T22:40:52.411707+00:00",
+      "timestamp": "2026-12-15T06:16:11.749882+00:00",
       "notes": ""
     },
     {
       "name": "Startupsea",
       "url": "http://startupsea.com/",
       "status": "failed",
-      "http_status": 400,
+      "http_status": 429,
       "attempt": 1,
-      "timestamp": "2026-12-07T22:40:56.045551+00:00",
+      "timestamp": "2026-12-15T06:16:16.350137+00:00",
       "notes": ""
     },
     {
@@ -3922,7 +3913,7 @@
       "status": "failed",
       "http_status": 405,
       "attempt": 1,
-      "timestamp": "2026-12-07T22:41:04.020302+00:00",
+      "timestamp": "2026-12-15T06:16:25.054309+00:00",
       "notes": ""
     },
     {
@@ -3931,7 +3922,7 @@
       "status": "failed",
       "http_status": 404,
       "attempt": 1,
-      "timestamp": "2026-12-07T22:41:08.039041+00:00",
+      "timestamp": "2026-12-15T06:16:29.028415+00:00",
       "notes": ""
     },
     {
@@ -3940,17 +3931,8 @@
       "status": "failed",
       "http_status": null,
       "attempt": 3,
-      "timestamp": "2026-12-07T22:41:15.600812+00:00",
+      "timestamp": "2026-12-15T06:16:36.523281+00:00",
       "notes": "Exceeded retries"
-    },
-    {
-      "name": "Aitrendz",
-      "url": "https://aitrendz.xyz/",
-      "status": "failed",
-      "http_status": 404,
-      "attempt": 1,
-      "timestamp": "2026-12-07T22:41:21.146866+00:00",
-      "notes": ""
     },
     {
       "name": "Startupaitools",
@@ -3958,7 +3940,7 @@
       "status": "failed",
       "http_status": 404,
       "attempt": 1,
-      "timestamp": "2026-12-07T22:41:27.225503+00:00",
+      "timestamp": "2026-12-15T06:16:48.037248+00:00",
       "notes": ""
     },
     {
@@ -3967,17 +3949,17 @@
       "status": "failed",
       "http_status": null,
       "attempt": 3,
-      "timestamp": "2026-12-07T22:41:34.759309+00:00",
+      "timestamp": "2026-12-15T06:16:55.645538+00:00",
       "notes": "Exceeded retries"
     },
     {
       "name": "Thewarehouse",
       "url": "https://thewarehouse.ai/",
       "status": "failed",
-      "http_status": 405,
-      "attempt": 1,
-      "timestamp": "2026-12-07T22:41:38.488837+00:00",
-      "notes": ""
+      "http_status": null,
+      "attempt": 3,
+      "timestamp": "2026-12-15T06:17:03.518162+00:00",
+      "notes": "Exceeded retries"
     },
     {
       "name": "Ai Search",
@@ -3985,7 +3967,7 @@
       "status": "failed",
       "http_status": 429,
       "attempt": 1,
-      "timestamp": "2026-12-07T22:41:41.945054+00:00",
+      "timestamp": "2026-12-15T06:17:07.025746+00:00",
       "notes": ""
     },
     {
@@ -3994,7 +3976,7 @@
       "status": "failed",
       "http_status": 403,
       "attempt": 1,
-      "timestamp": "2026-12-07T22:41:45.250753+00:00",
+      "timestamp": "2026-12-15T06:17:10.831736+00:00",
       "notes": ""
     },
     {
@@ -4003,7 +3985,7 @@
       "status": "failed",
       "http_status": null,
       "attempt": 3,
-      "timestamp": "2026-12-07T22:41:53.773692+00:00",
+      "timestamp": "2026-12-15T06:17:19.103951+00:00",
       "notes": "Exceeded retries"
     },
     {
@@ -4012,7 +3994,7 @@
       "status": "failed",
       "http_status": 522,
       "attempt": 1,
-      "timestamp": "2026-12-07T22:42:36.062030+00:00",
+      "timestamp": "2026-12-15T06:18:01.377394+00:00",
       "notes": ""
     },
     {
@@ -4021,7 +4003,7 @@
       "status": "failed",
       "http_status": 403,
       "attempt": 1,
-      "timestamp": "2026-12-07T22:42:40.612438+00:00",
+      "timestamp": "2026-12-15T06:18:05.887076+00:00",
       "notes": ""
     },
     {
@@ -4030,7 +4012,7 @@
       "status": "failed",
       "http_status": null,
       "attempt": 3,
-      "timestamp": "2026-12-07T22:42:48.670906+00:00",
+      "timestamp": "2026-12-15T06:18:14.427538+00:00",
       "notes": "Exceeded retries"
     },
     {
@@ -4039,7 +4021,7 @@
       "status": "failed",
       "http_status": 404,
       "attempt": 1,
-      "timestamp": "2026-12-07T22:42:52.705891+00:00",
+      "timestamp": "2026-12-15T06:18:18.511745+00:00",
       "notes": ""
     },
     {
@@ -4048,7 +4030,7 @@
       "status": "failed",
       "http_status": null,
       "attempt": 3,
-      "timestamp": "2026-12-07T22:43:00.362292+00:00",
+      "timestamp": "2026-12-15T06:18:26.176255+00:00",
       "notes": "Exceeded retries"
     },
     {
@@ -4057,7 +4039,7 @@
       "status": "failed",
       "http_status": 404,
       "attempt": 1,
-      "timestamp": "2026-12-07T22:43:04.865690+00:00",
+      "timestamp": "2026-12-15T06:18:32.105018+00:00",
       "notes": ""
     },
     {
@@ -4066,7 +4048,7 @@
       "status": "failed",
       "http_status": 405,
       "attempt": 1,
-      "timestamp": "2026-12-07T22:43:08.391045+00:00",
+      "timestamp": "2026-12-15T06:18:35.701287+00:00",
       "notes": ""
     },
     {
@@ -4075,7 +4057,7 @@
       "status": "failed",
       "http_status": 403,
       "attempt": 1,
-      "timestamp": "2026-12-07T22:43:11.780753+00:00",
+      "timestamp": "2026-12-15T06:18:39.117047+00:00",
       "notes": ""
     },
     {
@@ -4084,7 +4066,7 @@
       "status": "failed",
       "http_status": null,
       "attempt": 3,
-      "timestamp": "2026-12-07T22:43:20.605082+00:00",
+      "timestamp": "2026-12-15T06:18:47.522875+00:00",
       "notes": "Exceeded retries"
     },
     {
@@ -4093,7 +4075,7 @@
       "status": "failed",
       "http_status": 405,
       "attempt": 1,
-      "timestamp": "2026-12-07T22:43:24.110453+00:00",
+      "timestamp": "2026-12-15T06:18:51.175388+00:00",
       "notes": ""
     },
     {
@@ -4101,7 +4083,7 @@
       "url": "https://ai-hunter.io",
       "status": "failed",
       "http_status": null,
-      "timestamp": "2026-12-07T22:43:28.552521+00:00",
+      "timestamp": "2026-12-15T06:18:55.288323+00:00",
       "notes": "Playwright error: Page.goto: net::ERR_CERT_COMMON_NAME_INVALID at https://ai-hunter.io/\nCall log:\n  - navigating to \"https://ai-hunter.io/\", waiting until \"domcontentloaded\"\n"
     },
     {
@@ -4109,7 +4091,7 @@
       "url": "https://wisepickai.com",
       "status": "failed",
       "http_status": null,
-      "timestamp": "2026-12-07T22:43:40.499916+00:00",
+      "timestamp": "2026-12-15T06:19:07.458932+00:00",
       "notes": "No fillable fields found"
     },
     {
@@ -4117,7 +4099,7 @@
       "url": "https://aichief.com",
       "status": "failed",
       "http_status": null,
-      "timestamp": "2026-12-07T22:43:52.929204+00:00",
+      "timestamp": "2026-12-15T06:19:19.340580+00:00",
       "notes": "No fillable fields found"
     },
     {
@@ -4125,7 +4107,7 @@
       "url": "https://aiapps.com",
       "status": "failed",
       "http_status": null,
-      "timestamp": "2026-12-07T22:43:58.317793+00:00",
+      "timestamp": "2026-12-15T06:19:24.946432+00:00",
       "notes": "No fillable fields found"
     },
     {
@@ -4133,7 +4115,7 @@
       "url": "https://soverin.ai",
       "status": "failed",
       "http_status": null,
-      "timestamp": "2026-12-07T22:44:10.150471+00:00",
+      "timestamp": "2026-12-15T06:19:36.818590+00:00",
       "notes": "No fillable fields found"
     },
     {
@@ -4141,7 +4123,7 @@
       "url": "https://lachief.io",
       "status": "failed",
       "http_status": null,
-      "timestamp": "2026-12-07T22:44:15.039378+00:00",
+      "timestamp": "2026-12-15T06:19:41.364772+00:00",
       "notes": "No fillable fields found"
     },
     {
@@ -4149,7 +4131,7 @@
       "url": "https://dessign.net",
       "status": "failed",
       "http_status": null,
-      "timestamp": "2026-12-07T22:44:20.773437+00:00",
+      "timestamp": "2026-12-15T06:19:46.998243+00:00",
       "notes": "No fillable fields found"
     },
     {
@@ -4157,7 +4139,7 @@
       "url": "https://stratup.ai/en/ais",
       "status": "failed",
       "http_status": null,
-      "timestamp": "2026-12-07T22:44:33.499277+00:00",
+      "timestamp": "2026-12-15T06:19:59.559792+00:00",
       "notes": "No fillable fields found"
     },
     {
@@ -4165,7 +4147,7 @@
       "url": "https://itirupati.com/ai-tools-apps",
       "status": "failed",
       "http_status": null,
-      "timestamp": "2026-12-07T22:44:39.246684+00:00",
+      "timestamp": "2026-12-15T06:20:05.197528+00:00",
       "notes": "No fillable fields found"
     },
     {
@@ -4173,7 +4155,7 @@
       "url": "https://topaitools.com/tools",
       "status": "failed",
       "http_status": null,
-      "timestamp": "2026-12-07T22:44:43.982170+00:00",
+      "timestamp": "2026-12-15T06:20:19.443719+00:00",
       "notes": "No fillable fields found"
     },
     {
@@ -4181,15 +4163,15 @@
       "url": "https://gpt3demo.com",
       "status": "failed",
       "http_status": null,
-      "timestamp": "2026-12-07T22:45:55.274195+00:00",
-      "notes": "No submit button found"
+      "timestamp": "2026-12-15T06:20:29.834427+00:00",
+      "notes": "No fillable fields found"
     },
     {
       "name": "Aiforeveryone",
       "url": "https://aiforeveryone.org",
       "status": "failed",
       "http_status": null,
-      "timestamp": "2026-12-07T22:46:12.905271+00:00",
+      "timestamp": "2026-12-15T06:20:45.603218+00:00",
       "notes": "No fillable fields found"
     },
     {
@@ -4197,7 +4179,7 @@
       "url": "https://powerfulai.tools",
       "status": "failed",
       "http_status": null,
-      "timestamp": "2026-12-07T22:47:49.103939+00:00",
+      "timestamp": "2026-12-15T06:22:23.967338+00:00",
       "notes": "No submit button found"
     },
     {
@@ -4205,7 +4187,7 @@
       "url": "https://aijourney.so",
       "status": "failed",
       "http_status": null,
-      "timestamp": "2026-12-07T23:12:29.853265+00:00",
+      "timestamp": "2026-12-15T06:23:30.440051+00:00",
       "notes": "No fillable fields found"
     },
     {
@@ -4213,7 +4195,7 @@
       "url": "https://aitechsuite.com",
       "status": "failed",
       "http_status": null,
-      "timestamp": "2026-12-07T23:12:42.202864+00:00",
+      "timestamp": "2026-12-15T06:23:42.663928+00:00",
       "notes": "No fillable fields found"
     },
     {
@@ -4221,7 +4203,7 @@
       "url": "https://app.aibase.com",
       "status": "failed",
       "http_status": null,
-      "timestamp": "2026-12-07T23:12:49.434241+00:00",
+      "timestamp": "2026-12-15T06:23:50.788858+00:00",
       "notes": "No fillable fields found"
     },
     {
@@ -4229,7 +4211,7 @@
       "url": "https://seofai.com",
       "status": "failed",
       "http_status": null,
-      "timestamp": "2026-12-07T23:12:54.290476+00:00",
+      "timestamp": "2026-12-15T06:23:55.234063+00:00",
       "notes": "No fillable fields found"
     },
     {
@@ -4237,7 +4219,7 @@
       "url": "https://brouseai.com",
       "status": "failed",
       "http_status": null,
-      "timestamp": "2026-12-07T23:12:59.266022+00:00",
+      "timestamp": "2026-12-15T06:24:00.013962+00:00",
       "notes": "No fillable fields found"
     },
     {
@@ -4245,7 +4227,7 @@
       "url": "https://navtools.ai",
       "status": "failed",
       "http_status": null,
-      "timestamp": "2026-12-07T23:13:04.404914+00:00",
+      "timestamp": "2026-12-15T06:24:04.575721+00:00",
       "notes": "No fillable fields found"
     },
     {
@@ -4253,7 +4235,7 @@
       "url": "https://listmyai.net/tools",
       "status": "failed",
       "http_status": null,
-      "timestamp": "2026-12-07T23:13:09.559589+00:00",
+      "timestamp": "2026-12-15T06:24:08.758797+00:00",
       "notes": "No fillable fields found"
     },
     {
@@ -4261,7 +4243,7 @@
       "url": "https://aitoolhub.net",
       "status": "failed",
       "http_status": null,
-      "timestamp": "2026-12-07T23:13:15.516256+00:00",
+      "timestamp": "2026-12-15T06:24:15.239501+00:00",
       "notes": "No submit button found"
     },
     {
@@ -4269,7 +4251,7 @@
       "url": "https://future-pedia.com",
       "status": "failed",
       "http_status": null,
-      "timestamp": "2026-12-07T23:13:50.411404+00:00",
+      "timestamp": "2026-12-15T06:24:50.012322+00:00",
       "notes": "No fillable fields found"
     },
     {
@@ -4277,17 +4259,81 @@
       "url": "https://iseoai.com",
       "status": "failed",
       "http_status": null,
-      "timestamp": "2026-12-07T23:13:59.301075+00:00",
+      "timestamp": "2026-12-15T06:24:59.693257+00:00",
+      "notes": "No fillable fields found"
+    },
+    {
+      "name": "Theailibrary",
+      "url": "https://theailibrary.co",
+      "status": "failed",
+      "http_status": null,
+      "timestamp": "2026-12-15T07:19:17.138244+00:00",
+      "notes": "No fillable fields found"
+    },
+    {
+      "name": "Aitoolselection",
+      "url": "https://aitoolselection.com",
+      "status": "success",
+      "http_status": 200,
+      "timestamp": "2026-12-15T07:19:55.235227+00:00",
+      "notes": "Submitted via Playwright"
+    },
+    {
+      "name": "Mavtools",
+      "url": "https://mavtools.com",
+      "status": "failed",
+      "http_status": null,
+      "timestamp": "2026-12-15T07:20:07.359593+00:00",
+      "notes": "No fillable fields found"
+    },
+    {
+      "name": "Aitrendz",
+      "url": "https://aitrendz.xyz",
+      "status": "failed",
+      "http_status": null,
+      "timestamp": "2026-12-15T07:20:15.098775+00:00",
+      "notes": "No fillable fields found"
+    },
+    {
+      "name": "Itsbetterwithai",
+      "url": "https://itsbetterwithai.com",
+      "status": "failed",
+      "http_status": null,
+      "timestamp": "2026-12-15T07:20:32.557108+00:00",
+      "notes": "No fillable fields found"
+    },
+    {
+      "name": "Aplicaciones",
+      "url": "https://aplicaciones.ai/en",
+      "status": "failed",
+      "http_status": null,
+      "timestamp": "2026-12-15T07:20:45.271455+00:00",
+      "notes": "No fillable fields found"
+    },
+    {
+      "name": "Library",
+      "url": "https://library.phygital.plus",
+      "status": "failed",
+      "http_status": null,
+      "timestamp": "2026-12-15T07:20:52.387595+00:00",
+      "notes": "No fillable fields found"
+    },
+    {
+      "name": "Waildworld",
+      "url": "https://waildworld.com",
+      "status": "failed",
+      "http_status": null,
+      "timestamp": "2026-12-15T07:20:58.156300+00:00",
       "notes": "No fillable fields found"
     }
   ],
   "summary": {
-    "total": 480,
-    "success": 260,
-    "failed": 219,
+    "total": 486,
+    "success": 262,
+    "failed": 223,
     "skipped": 0,
     "manual": 1,
     "manually_submitted": 0,
-    "last_run": "2026-12-07T23:13:59.352580+00:00"
+    "last_run": "2026-12-15T07:20:58.198370+00:00"
   }
 }
